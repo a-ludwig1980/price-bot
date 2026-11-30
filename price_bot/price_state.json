@@ -4,10 +4,10 @@
   "price_raw": 69.99,
   "discount_raw": null,
   "sales_status": "onsale",
-  "updated_at": "2026-11-29T13:58:07",
+  "updated_at": "2026-11-30T15:55:59",
   "last_scheduled_push": "2026-04-18T18",
   "fired_today": {
-    "2026-11-29": [
+    "2026-11-30": [
       "06:00"
     ]
   }
